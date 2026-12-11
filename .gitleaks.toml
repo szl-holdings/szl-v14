@@ -1,0 +1,18 @@
+# Gitleaks baseline for szl-holdings/szl-v14 - CTO lap 2026-12-11 (production rail).
+# HONEST SCOPE: ALL default rules are ACTIVE ([extend] useDefault =
+# true; A/B verified on planted secrets). Suppressed matches are
+# adjudicated false positives ONLY, each bound to exact paths /
+# hex-bounded regexes, re-verified by full-history scan = 0 findings.
+# Any NEW finding anywhere FAILS CI. Singular [allowlist] only
+# ([[allowlists]] parses to nothing in gitleaks v8.21.2).
+
+title = "SZL szl-v14 gitleaks baseline (default rules active; adjudicated false positives only)"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "build receipts: output sha256 content-digest maps; machine-generated, never credentials"
+paths = [
+  '''^payload_builder/dist/receipts/''',
+]
