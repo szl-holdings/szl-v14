@@ -23,6 +23,17 @@ Sections are the source. dist/ is derived. Never hand-edit dist/.
 
 Estate on Hugging Face: models, datasets and Spaces are published under the [SZLHOLDINGS](https://huggingface.co/SZLHOLDINGS) org.
 
+## Scope and data boundary
+
+The excerpt does not state that the repository is non-clinical or synthetic-only, and it does not define patient-data or PHI handling; these properties are UNKNOWN. The documented control plane is read-only, and `dns apply` prints an authorization packet and stops. Sections are the source; `dist/` is derived and must never be hand-edited.
+
+## What this is NOT
+
+- Not a write-capable control plane: `szl-v14/` is read-only.
+- Not an automatic DNS change mechanism: `dns apply` prints an authorization packet and stops.
+- Not a repository with authoritative, hand-editable `dist/` content: sections are the source, `dist/` is derived, and `dist/` must never be hand-edited.
+- Not a successful Cloudflare capture in the recorded snapshot: Cloudflare is BLOCKED (6003/6103).
+
 ## License
 
 Apache-2.0 — see [LICENSE](LICENSE).
